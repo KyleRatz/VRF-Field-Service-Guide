@@ -35,7 +35,7 @@ function centralDate(dateKey,hour,minute=0){
 }
 
 function ownerCode(summary){
-  if(/^SI\b/i.test(summary))return 1;
+  if(/^(?:RESCHEDULED-)?SI\b/i.test(summary))return 1;
   if(/tournament|gold cup/i.test(summary))return 2;
   return 0;
 }
